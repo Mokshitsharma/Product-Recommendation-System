@@ -9,6 +9,16 @@
 
 </div>
 
+## Problem statement
+
+Online shoppers leave when they cannot find similar products quickly, and a new store has no purchase history
+to power collaborative recommendations.
+
+## Solution
+
+A content-based recommender: describe each Amazon product by its text (name, category, about), turn it into
+TF-IDF vectors and recommend the products with the highest cosine similarity. No user history is needed.
+
 ## ✨ Highlights
 
 - Product text turned into TF-IDF vectors
@@ -25,6 +35,30 @@ pip install pandas numpy scikit-learn matplotlib seaborn jupyter
 jupyter notebook main.ipynb
 ```
 
+## Tech stack
+
+Python, pandas, NumPy, scikit-learn, Matplotlib, Seaborn, Jupyter.
+
+## Setup
+
+```bash
+pip install -r requirements.txt jupyter
+jupyter notebook main.ipynb
+```
+
+## Results
+
+`get_recommendations("<product name>")` returns the most similar products; the notebook also charts prices,
+discounts, ratings and categories.
+
+## Limitations and future work
+
+- Text similarity only: it ignores ratings and price, so it can recommend a poorly rated twin.
+- Next: blend in ratings and add an offline evaluation (precision@k on category matches).
+
+
 ---
 
 <div align="center"><sub>Built by <a href="https://github.com/Mokshitsharma">Mokshit Sharma</a> · <a href="https://mokshitsharma27.vercel.app/">Portfolio</a> · <a href="https://www.linkedin.com/in/mokshit-sharma-75b5ab305">LinkedIn</a></sub></div>
+
+<!-- 8-layer -->
